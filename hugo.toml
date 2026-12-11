@@ -2,7 +2,7 @@ baseURL = "https://algorithm.cs12.ir"
 languageCode = "fa-ir"
 # بهتره که به این شکل باشه : اسم مبحث + به سبک تِرِد 
 # مثلا : شبکه به سبک تِرِد
-title = "عنوان سایت"
+title = "الگوریتم به سبک ترد"
 
 # ===========================================
 # تنظیمات کلی سایت
@@ -10,13 +10,15 @@ title = "عنوان سایت"
 
 [params]
 # توضیح کوتاه برای کل سایت بیشتر بدرد seo میخوره
-description = "توضیح کوتاه مثلا یادگیری شبکه با تِرد های کوتاه"
-threads_preview_count = 3
+description = "یادگیری الگوریتم با تردهای کوتاه — از شهود چای تا پیشرفته"
+# تعداد ترد پیش‌نمایش هر فاز در صفحه‌ی فهرست — از ۲۶ نوامبر ۲۰۲۶ به درخواست اهورا: ۵ ترد
+# نمایش داده می‌شود و بقیه با دکمه‌ی «مشاهده N تِرِد دیگه» (N = تعداد باقی‌مانده) می‌آیند
+threads_preview_count = 5
 threads_chap_count_per_page = 2
 
 [params.banner]
 # مثلا سیستم عامل یا شبکه
-subject = "اسم مبحث"
+subject = "الگوریتم"
 
 # ===========================================
 # تنظیمات دارک مود
@@ -42,11 +44,11 @@ text = " مگه میشه مطلبی بدون لایسنس آخه؟ لایسنس 
 # ===========================================
 
 [params.author]
-name = "اسم نویسنده"
+name = "اهورا"
 # بیوگرافی کوتاه نویسنده که زیر اسمش نمایش داده میشه
-bio = "دانشجوی علوم کامپیوتر و علاقمند به برنامه‌نویسی سطح پایین، در حال حاضر روی پروژه وبها کار می‌کنم"
+bio = "نویسنده‌ی دوره‌ی الگوریتم به سبک ترد"
 # آدرس عکس پروفایل نویسنده 
-avatar = "/assets/static-pic/avatar.png"
+avatar = "assets/static-pic/avatar.png"
 # لینک صفحه دونیت یا حمایت مالی
 donate_url = "#"
 
@@ -61,7 +63,7 @@ donate_url = "#"
 # مثال: {name = "github", url = "https://github.com/user"}
 
 social_links = [
-  {name = "گیت هابم", url = "https://github.com/user"},
+  {name = "گیت هابم", url = "https://github.com/Ahuracode"},
   {name = "تلگرام", url = "#"},
 ]
 
@@ -90,18 +92,21 @@ copied_text = "کپی شد"
 read_message = "شما این تِرِد رو مطالعه کردید آفرین.🍻"
 # متن دکمه "خواندی؟ کلیک کن"
 mark_read_text = "خوندی؟ کلیک کن"
-# متن دکمه بعد از کلیک (یعنی ترد خوانده شده)
-marked_read_text = "خونده نشده"
+# متن دکمه بعد از کلیک (یعنی ترد خوانده شده) — باید حالت «خوانده شده» را نشان بدهد،
+# نه «خونده نشده» (مقدار قبلی با بنر «شما این تِرِد رو مطالعه کردید» در تضاد بود)
+marked_read_text = "خوانده شده ✓"
 # متن عنوان مدال تبریک بعد از خوندن ترد
 congrats_title = "تبریک عرض مینمایم"
 # متن مدال تبریک (کاراکتر {count} با تعداد تردهای خوانده شده جایگزین میشه)
 congrats_text = "تا الان {count} ترد خوندی بنازمتتتت"
 # متن اشتراک‌گذاری (کاراکتر {title} با عنوان ترد جایگزین میشه)
 share_text = "سلام دوستان! ترد '{title}' رو بخونید، خیلی مفیده"
-# تعداد ترد در هر صفحه مربوط به اون فصل مثلا : /threads/chapter1
+# تعداد ترد در هر صفحه مربوط به اون فصل — دیگر استفاده نمی‌شود: از ۲۶ نوامبر ۲۰۲۶
+# صفحه‌ی فصل بدون صفحه‌بندی است و همه‌ی تردها را یک‌جا نشان می‌دهد (به درخواست اهورا)
 threads_per_page = 5
-# آدرس عکس تبریک (بعد از خوندن ترد)
-congrats_image = "/assets/static-pic/congrat.gif"
+# آدرس عکس تبریک (بعد از خوندن ترد) — دختر موقرمز، به انتخاب اهورا (۲۶ نوامبر ۲۰۲۶،
+# جایگزین گیف گربه‌ی پیش‌فرض قالب؛ فایل از عکسی که خودش فرستاد)
+congrats_image = "assets/static-pic/congrats-girl.jpg"
 
 # ===========================================
 # دست نزن به این بخش برادر من خب...
@@ -119,7 +124,7 @@ congrats_image = "/assets/static-pic/congrat.gif"
 
 [params.github]
 # آدرس ریپو گیت هابتون رو این شکلی بزارید :  username/repo-name
-repo = "The-CS12/ntb-theme"
+repo = "Ahuracode/algorithm-course"
 # برنچ اصلی رو هم بزارید...
 branch = "content"
 
@@ -131,11 +136,24 @@ branch = "content"
 # ===========================================
 
 [params.giscus]
-# اسکریپتی که از giscus گرفتید رو اینجا پیست کنید
+# اسکریپت giscus — سیستم نظرات دوره (۲۷ نوامبر ۲۰۲۶)
+# repo: Ahuracode/algorithm-course — Discussions فعال شد و دسته‌ی Announcements برای نظرات انتخاب شد
 script = '''
-
-# جای اسکریپتتون این کامنت رو پاک کنید و اسکریپت رو اینجا بزارید.
-
+<script src="https://giscus.app/client.js"
+        data-repo="Ahuracode/algorithm-course"
+        data-repo-id="R_kgDOV7zwVA"
+        data-category="Announcements"
+        data-category-id="DIC_kwDOV7zwVM4DMFKL"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="light"
+        data-lang="fa"
+        crossorigin="anonymous"
+        async>
+</script>
 '''
 
 
