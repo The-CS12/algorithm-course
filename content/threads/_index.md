@@ -1,3 +1,3 @@
 ---
-title: "لیست تردها"
+title: "Threads"
 ---
