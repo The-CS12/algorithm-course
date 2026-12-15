@@ -5,6 +5,8 @@
 <title>
 {{ if .IsHome }}
 {{ .Site.Title }}
+{{ else if eq .Kind "404" }}
+پیدا نشد | {{ .Site.Title }}
 {{ else }}
 {{ .Title }} | {{ .Site.Title }}
 {{ end }}
