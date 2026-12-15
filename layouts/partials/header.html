@@ -25,14 +25,18 @@
                     </svg>
                 </div>
                 {{ end }}
+                {{ with .Site.Params.author.donate_url }}
+                {{ if ne . "#" }}
                 <div class="svg-cont por" data-tooltip-text="دونیت کنید">
                     <svg viewBox="0 0 320 512">
                         <use href="#_DONATE_ICON" xlink:href="#_DONATE_ICON"></use>
                     </svg>
-                    <a href="{{ .Site.Params.author.donate_url }}" target="_blank" title="دونیت کنید" class="farhana">
+                    <a href="{{ . }}" target="_blank" title="دونیت کنید" class="farhana">
                         <span class="sonly">دونیت کنید.</span>
                     </a>
                 </div>
+                {{ end }}
+                {{ end }}
                  {{ if eq .Kind "page" }}
                     <div class="svg-cont por" data-tooltip-text="بازگشت به صفحه قبل">
                     <svg  viewBox="0 0 512 512">

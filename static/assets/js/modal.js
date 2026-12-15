@@ -13,7 +13,7 @@ let copyValue = ""
 function renderSocialLinks(json) {
   if (!json) { modalSocial.innerHTML = ""; modalSocial.classList.add("hidden"); return }
   try {
-    const links = JSON.parse(json)
+    const links = JSON.parse(json).filter(link => link.url && link.url !== "#")
     if (!Array.isArray(links) || links.length === 0) { modalSocial.classList.add("hidden"); return }
     modalSocial.innerHTML = links.map(link =>
       `<a href="${link.url}" target="_blank" class="social-tag">${link.name}</a>`

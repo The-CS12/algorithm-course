@@ -16,7 +16,7 @@
              </div>
             <main>
                 {{ if .Params.image }}
-                <img src="{{ (printf "assets/img/%s" .Params.image) | relURL }}" alt="تصویر: اوپس 502" title="{{.Title}}" class="disp-B timg">
+                <img src="{{ (printf "assets/img/%s" .Params.image) | relURL }}" alt="{{ .Title }}" title="{{.Title}}" class="disp-B timg">
                 {{ end }}
                 <article class="thread-detail fl" style="flex-direction: column; gap: 15px;"
                     data-uid="{{ path.Base .File.Dir  }}-{{ .File.BaseFileName }}"
@@ -34,7 +34,7 @@
                             data-modal-text="{{ .Site.Params.author.bio }}"
                             data-modal-social='{{ .Site.Params.author.social.social_links | jsonify }}'
                        >
-                            <img src="{{ .Site.Params.author.avatar | relURL }}" alt="اوپس: تصویر 502" title="تصویر پروفایل نویسنده" class="disp-B borOK" width="50" height="50" />
+                            <img src="{{ .Site.Params.author.avatar | relURL }}" alt="تصویر پروفایل نویسنده" title="تصویر پروفایل نویسنده" class="disp-B borOK" width="50" height="50" />
                         </div>
                         <div class="x">
                             <b class="disp-B"> {{ .Site.Params.author.name }} </b>
